@@ -1,0 +1,6 @@
+# основные зависимости FinSaaS
+pywebview>=5.0
+reportlab>=4.0
+plyer>=2.1
+# для сборки в .exe (нужен только при упаковке)
+pyinstaller>=6.0

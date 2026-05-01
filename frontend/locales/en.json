@@ -1,0 +1,100 @@
+{
+  "app_name": "FinSaaS",
+  "search_placeholder": "Search...",
+  "new_invoice": "New invoice",
+  "menu": {
+    "dashboard": "Dashboard",
+    "invoices": "Invoices",
+    "clients": "Clients",
+    "finance": "Income / Expense",
+    "payments": "Payments",
+    "analytics": "Analytics",
+    "documents": "Documents",
+    "reminders": "Reminders",
+    "settings": "Settings"
+  },
+  "cards": {
+    "total_income": "Total income",
+    "total_expense": "Total expense",
+    "pending": "Pending",
+    "invoice_count": "Invoices"
+  },
+  "chart": { "title": "Yearly income" },
+  "quick": {
+    "title": "Quick actions",
+    "new_invoice": "Create invoice",
+    "add_client": "Add client",
+    "upload_doc": "Upload document"
+  },
+  "recent_invoices": "Recent invoices",
+  "all_invoices": "All invoices",
+  "status": { "paid": "Paid", "pending": "Pending", "overdue": "Overdue" },
+  "invoices": {
+    "title": "Invoices",
+    "number": "Number",
+    "client": "Client",
+    "amount": "Amount",
+    "date": "Date",
+    "status": "Status",
+    "description": "Description",
+    "actions": "Actions",
+    "empty": "No invoices yet",
+    "pdf": "PDF",
+    "mark_paid": "Mark as paid",
+    "delete": "Delete",
+    "create_title": "Create invoice",
+    "submit": "Create invoice"
+  },
+  "clients": {
+    "title": "Clients",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "invoices_count": "Invoices",
+    "total": "Total",
+    "empty": "No clients yet",
+    "add": "Add client",
+    "delete": "Delete"
+  },
+  "finance": {
+    "title": "Income / Expense",
+    "income": "Income",
+    "expense": "Expense",
+    "type": "Type",
+    "category": "Category",
+    "amount": "Amount",
+    "date": "Date",
+    "title_lbl": "Title",
+    "add": "Add transaction",
+    "empty": "No transactions yet"
+  },
+  "reminders": {
+    "title": "Reminders",
+    "add": "Add reminder",
+    "empty": "No reminders yet",
+    "done": "Done",
+    "todo": "Open"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "company": "Company name",
+    "currency": "Currency",
+    "save": "Save",
+    "saved": "Saved",
+    "export": "Export",
+    "export_clients": "Export clients",
+    "export_invoices": "Export invoices",
+    "export_transactions": "Export transactions"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "confirm_delete": "Delete this record?",
+    "cancel": "Cancel",
+    "ok": "OK",
+    "save": "Save",
+    "add": "Add"
+  },
+  "months": ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]
+}

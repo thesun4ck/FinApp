@@ -1,0 +1,20 @@
+# байткод Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# база данных и сборка
+finsaas.db
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+
+# среды и кэш
+.idea/
+.vscode/
+.DS_Store
+
+# логи
+*.log

@@ -1,0 +1,100 @@
+{
+  "app_name": "FinSaaS",
+  "search_placeholder": "Поиск...",
+  "new_invoice": "Новый счёт",
+  "menu": {
+    "dashboard": "Дашборд",
+    "invoices": "Счета",
+    "clients": "Клиенты",
+    "finance": "Доходы / Расходы",
+    "payments": "Платежи",
+    "analytics": "Аналитика",
+    "documents": "Документы",
+    "reminders": "Напоминания",
+    "settings": "Настройки"
+  },
+  "cards": {
+    "total_income": "Общий доход",
+    "total_expense": "Общий расход",
+    "pending": "Ожидают оплату",
+    "invoice_count": "Всего счетов"
+  },
+  "chart": { "title": "Доход за год" },
+  "quick": {
+    "title": "Быстрые действия",
+    "new_invoice": "Создать счёт",
+    "add_client": "Добавить клиента",
+    "upload_doc": "Загрузить документ"
+  },
+  "recent_invoices": "Последние счета",
+  "all_invoices": "Все счета",
+  "status": { "paid": "Оплачен", "pending": "Ожидает", "overdue": "Просрочен" },
+  "invoices": {
+    "title": "Счета",
+    "number": "Номер",
+    "client": "Клиент",
+    "amount": "Сумма",
+    "date": "Дата",
+    "status": "Статус",
+    "description": "Описание",
+    "actions": "Действия",
+    "empty": "Счетов пока нет",
+    "pdf": "PDF",
+    "mark_paid": "Отметить оплаченным",
+    "delete": "Удалить",
+    "create_title": "Создание счёта",
+    "submit": "Создать счёт"
+  },
+  "clients": {
+    "title": "Клиенты",
+    "name": "Имя",
+    "email": "Email",
+    "phone": "Телефон",
+    "invoices_count": "Счетов",
+    "total": "Сумма",
+    "empty": "Клиентов пока нет",
+    "add": "Добавить клиента",
+    "delete": "Удалить"
+  },
+  "finance": {
+    "title": "Доходы / Расходы",
+    "income": "Доход",
+    "expense": "Расход",
+    "type": "Тип",
+    "category": "Категория",
+    "amount": "Сумма",
+    "date": "Дата",
+    "title_lbl": "Название",
+    "add": "Добавить транзакцию",
+    "empty": "Транзакций пока нет"
+  },
+  "reminders": {
+    "title": "Напоминания",
+    "add": "Добавить напоминание",
+    "empty": "Напоминаний пока нет",
+    "done": "Сделано",
+    "todo": "В работе"
+  },
+  "settings": {
+    "title": "Настройки",
+    "language": "Язык",
+    "company": "Название компании",
+    "currency": "Валюта",
+    "save": "Сохранить",
+    "saved": "Сохранено",
+    "export": "Экспорт",
+    "export_clients": "Экспорт клиентов",
+    "export_invoices": "Экспорт счетов",
+    "export_transactions": "Экспорт транзакций"
+  },
+  "common": {
+    "loading": "Загрузка...",
+    "error": "Ошибка",
+    "confirm_delete": "Удалить запись?",
+    "cancel": "Отмена",
+    "ok": "OK",
+    "save": "Сохранить",
+    "add": "Добавить"
+  },
+  "months": ["Янв","Фев","Мар","Апр","Май","Июн","Июл","Авг","Сен","Окт","Ноя","Дек"]
+}
